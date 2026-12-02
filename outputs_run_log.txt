@@ -1,0 +1,67 @@
+[1] instance: 6 zones, 6 bases, 5 scenarios (peak lambda 11.22/h)
+[2] anchor min_cost      : cov=0.000 t=14.60 K=156.0 gap=1.000
+[2] anchor max_coverage  : cov=1.000 t=5.17 K=307.9 gap=1.000
+[2] anchor min_time      : cov=1.000 t=5.17 K=307.2 gap=1.000
+[2] anchor min_gap       : cov=0.000 t=14.62 K=156.0 gap=0.000
+[3] epsilon sweep: 105 feasible solves, 0 infeasible
+[3] non-dominated frontier: 21 solutions
+[4] recommendation: cov=0.837 t=6.57 K=193.5 gap=0.080 | n_pub=[2 2 2 2 0 0] n_pri=[0 0 0 0 2 1]
+[5] comparators:
+       comparator  feasible  coverage      time   cost  gap   breach                                                               note       n_pub       n_pri        n_on  a_total
+    C1_status_quo      True  0.776537  7.137987 323.60 1.00 0.000000                                                same epsilon levels 4;4;2;2;0;0 4;4;0;0;0;0 0;0;0;0;0;0       24
+   C2_public_only      True  0.784247  7.257428 234.00 1.00 0.000000                              relaxed: public-only maximum coverage 3;4;3;2;0;0 0;0;0;0;0;0 0;0;0;0;0;0        0
+   C3_simple_rule      True  0.776537  7.144695 295.60 1.00 0.000000                                                same epsilon levels 4;4;2;2;0;0 2;2;0;0;0;0 2;2;0;0;0;0       24
+   C4_single_cost      True  0.000000 14.602974 156.00 1.00 0.000000                                                same epsilon levels 0;1;7;0;0;0 0;0;0;0;0;0 0;0;0;0;0;0        0
+C5_expected_value      True  0.190000 12.350777 156.00 1.00 0.083333 priority obligation infeasible in some scenarios; slack evaluation 0;0;8;0;0;0 0;0;0;0;0;0 0;0;0;0;0;0        0
+    C6_full_model      True  0.836667  6.570562 193.45 0.08 0.000000                                                same epsilon levels 2;2;2;2;0;0 0;0;0;0;2;1 0;0;0;0;0;0        9
+[6] discrete-event simulation ...
+       comparator  scenario  coverage  mean_response  uncovered_share  util_pub  util_pri
+    C1_status_quo    S1_low  0.707530       8.731737         0.000000  0.286875  0.000000
+    C1_status_quo   S2_mean  0.675540       9.008172         0.000000  0.349892  0.000000
+    C1_status_quo   S3_peak  0.704824       8.767355         0.000000  0.367781  0.046403
+    C1_status_quo  S4_avail  0.663313       9.123301         0.000000  0.397712  0.110680
+    C1_status_quo S5_travel  0.259548      10.592282         0.000000  0.332657  0.028792
+   C2_public_only    S1_low  0.721769       8.558715         0.000000  0.286144  0.000000
+   C2_public_only   S2_mean  0.685096       8.859936         0.000000  0.351233  0.000000
+   C2_public_only   S3_peak  0.655306       9.123815         0.000000  0.401092  0.000000
+   C2_public_only  S4_avail  0.577166       9.818188         0.000000  0.456944  0.000000
+   C2_public_only S5_travel  0.285929      10.759750         0.000000  0.351129  0.000000
+   C3_simple_rule    S1_low  0.708204       8.729651         0.000000  0.284540  0.000000
+   C3_simple_rule   S2_mean  0.672172       9.038444         0.000000  0.349063  0.000000
+   C3_simple_rule   S3_peak  0.689676       8.902107         0.000000  0.375360  0.078847
+   C3_simple_rule  S4_avail  0.650464       9.233339         0.000000  0.419759  0.130106
+   C3_simple_rule S5_travel  0.259076      10.634260         0.000000  0.334657  0.047645
+C5_expected_value    S1_low  0.189767      12.256372         0.389206  0.261402  0.000000
+C5_expected_value   S2_mean  0.189446      12.251967         0.391755  0.319629  0.000000
+C5_expected_value   S3_peak  0.190046      12.254362         0.389776  0.365613  0.000000
+C5_expected_value  S4_avail  0.191722      12.259628         0.386690  0.418594  0.000000
+C5_expected_value S5_travel  0.190086      13.648838         0.510287  0.256528  0.000000
+    C6_full_model    S1_low  0.755409       8.314918         0.000000  0.347199  0.321885
+    C6_full_model   S2_mean  0.686563       8.871824         0.000000  0.425540  0.400065
+    C6_full_model   S3_peak  0.628569       9.368729         0.000000  0.485191  0.458812
+    C6_full_model  S4_avail  0.497194      10.591962         0.000000  0.561217  0.622357
+    C6_full_model S5_travel  0.299864      11.403348         0.000000  0.466300  0.475398
+[7] sensitivity ...
+          family    variation  feasible  coverage     time   cost  gap       n_pub       n_pri
+       reference         base      True  0.836667 6.570562 193.45 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+availability_fee    C_av x0.7      True  0.836667 6.570562 184.63 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+availability_fee    C_av x1.0      True  0.836667 6.570562 193.45 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+availability_fee    C_av x1.3      True  0.836667 6.570562 202.27 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+          demand  demand x0.8      True  0.836667 6.570562 182.60 0.08 2;3;2;1;0;0 0;0;0;0;1;1
+          demand  demand x1.0      True  0.836667 6.570562 193.45 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+          demand  demand x1.2      True  0.842202 6.570562 219.00 0.08 2;2;2;2;0;0 1;1;0;0;2;1
+       threshold    theta 8.0      True  0.836667 6.570562 193.45 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+       threshold    theta 9.0      True  0.836667 6.570562 193.45 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+       threshold   theta 10.0      True  0.836667 6.570562 193.45 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+ s4_availability gamma_S4 0.5      True  0.836667 6.570562 193.45 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+ s4_availability gamma_S4 0.7      True  0.836667 6.570562 193.45 0.08 2;2;2;2;0;0 0;0;0;0;2;1
+ s4_availability gamma_S4 0.9      True  0.836667 6.570562 183.30 0.08 2;2;2;2;0;0 0;0;0;0;1;1
+tables exported: outputs/*.csv + tables/EMS_stochastic_tables.xlsx
+figures:
+  figure fig1_framework saved (png/tiff/svg + data)
+  figure fig2_case_scenarios saved (png/tiff/svg + data)
+  figure fig3_frontier saved (png/tiff/svg + data)
+  figure fig4_comparators saved (png/tiff/svg + data)
+  figure fig5_des_zones saved (png/tiff/svg + data)
+  figure fig6_sensitivity saved (png/tiff/svg + data)
+[8] done in 102.5 s -> outputs/

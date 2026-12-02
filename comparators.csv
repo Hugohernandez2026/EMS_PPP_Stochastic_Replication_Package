@@ -1,0 +1,7 @@
+comparator,feasible,coverage,time,cost,gap,breach,note,n_pub,n_pri,n_on,a_total
+C1_status_quo,True,0.7765369557077761,7.137987309931141,323.6,1.0,0.0,same epsilon levels,4;4;2;2;0;0,4;4;0;0;0;0,0;0;0;0;0;0,24
+C2_public_only,True,0.7842469058347776,7.257427524777756,234.0,1.0,0.0,relaxed: public-only maximum coverage,3;4;3;2;0;0,0;0;0;0;0;0,0;0;0;0;0;0,0
+C3_simple_rule,True,0.7765369557077761,7.144694720297258,295.6,1.0,0.0,same epsilon levels,4;4;2;2;0;0,2;2;0;0;0;0,2;2;0;0;0;0,24
+C4_single_cost,True,0.0,14.602973905638745,156.0,1.0,0.0,same epsilon levels,0;1;7;0;0;0,0;0;0;0;0;0,0;0;0;0;0;0,0
+C5_expected_value,True,0.19000000000000003,12.350777343750002,156.0,1.0,0.08333333333333337,priority obligation infeasible in some scenarios; slack evaluation,0;0;8;0;0;0,0;0;0;0;0;0,0;0;0;0;0;0,0
+C6_full_model,True,0.8366666666666669,6.57056152972648,193.45000000000002,0.07999999999999996,0.0,same epsilon levels,2;2;2;2;0;0,0;0;0;0;2;1,0;0;0;0;0;0,9

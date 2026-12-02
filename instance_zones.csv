@@ -1,0 +1,7 @@
+zone,centroid_x_km,centroid_y_km,demand_share,equivalent_radius_km,intra_zonal_distance_km
+Z1,0.0,0.0,0.24,2.82,1.69
+Z2,4.5,0.0,0.21,2.64,1.58
+Z3,9.0,0.0,0.19,2.51,1.5
+Z4,0.0,4.0,0.15,2.23,1.34
+Z5,4.5,4.0,0.12,1.99,1.2
+Z6,9.0,4.0,0.09,1.73,1.04
